@@ -1,2 +1,2 @@
-boto3>=1.44.19
+boto3>=1.44.23
 tomli>=2.5.0; python_version < "3.11"
